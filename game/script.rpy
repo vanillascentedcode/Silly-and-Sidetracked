@@ -75,23 +75,46 @@ label opendoor1:
         "No! You can still do the art...":
             show maya happy armdrooptalking
             m "yayyyy!!!!"
+            scene bg door
             m "first lemme show u my supa awesome portfolio..."
             show image portfolio
             "Hm... It's.. Not that good.,,,,"
-            "But better than anything you could do so it's a start?"
+            "But better than anything you could do so I guess it's a start?"
             m "oki oki now that you've permantly agreed that I'm your artist with no chance of taking it back..."
             "wait what"
             m "we have to set out our first plan of business!"
             show maya happy armdroopquiet
             menu:
                 "How should we start working?"
-                ""
+                "Start planning out the storyboard":
+                    jump storyboard
+                "Find a way to fund all comic-making costs":
+                    jump funding
+                "Try to get connections into the industry":
+                    jump connections
+                "Actually I don't think I want to work with you.":
+                    jump psycho
 
             return
         "Yes??? You're a psycho dude.":
             jump psycho
 
-
+label funding:
+    p "Well you need money to make for like comic production and stuff..."
+    p "And if we don't want to get involved with the industry, then we probably need to find a way to fund everything right??"
+    m "yesyes makes sense makes sense makes sense."
+    p "My only issue is I have no idea where we'd GET that funding from"
+    m "hrmhrm.. well i've got a few ideas if you want them??"
+    m "they may not be.... 100% legal tho.. mwehehehehehe..."
+    menu:
+        "...."
+        "I mean if we have no other options...":
+            p "Sure, what are your ideas?"
+        "I do NOT trust a single one of your ideas."
+            m "hey!!!! they're not that bad i swear..."
+    m "we could either rob a bank (we risk jail but i can escape :D)"
+    m "we could go to the casino and do some big winning"
+    m "or we could sell our souls to an evil witch!"
     
 label dontopen:
     "*DINGDINGDINGDING*"
