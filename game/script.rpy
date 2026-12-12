@@ -6,6 +6,7 @@
     # computer chat
 define m = Character("xXThe_Dark_Monarch4434Xx")
 define p = Character ("You")
+define w = Character("Witch")
 label start:
 
     # Show a background. This uses a placeholder by default, but you can
@@ -61,25 +62,29 @@ menu:
 
 label opendoor1:
     show maya happy armdrooptalking
-    m "haihai it's me xXThe_Dark_Monarch234356870Xx :D"
+    m "haihai it's me xXThe_Dark_Monarch234356870Xx ₍₍⚞(=ˆvˆ=)⚟⁾⁾"
     show maya happy armdroopquiet
     p "What."
     p "What are you doing at my house."
     show maya happy armdrooptalking
-    m "didn't you want to see my art lolol"
+    m "i found ur address online by stalking ur internet data!"
+    m "didn't you want to see my art lolol (=˃,˂=)"
     show maya happy armdroopquiet
     p "Not if it means coming into my house?????"
     show maya sad armdrooptalking
     m "wait.. does this mean you dont want me to do your art anymore..."
+    m "sob sob (╥﹏╥)"
     menu:
         "No! You can still do the art...":
             show maya happy armdrooptalking
-            m "yayyyy!!!!"
+            m "yayyyy!!!! (˶>⩊<˶)"
             scene bg door
+            show maya happy armdrooptalking
             m "first lemme show u my supa awesome portfolio..."
-            show image portfolio
+            #show image portfolio
             "Hm... It's.. Not that good.,,,,"
             "But better than anything you could do so I guess it's a start?"
+            hide image portfolio
             m "oki oki now that you've permantly agreed that I'm your artist with no chance of taking it back..."
             "wait what"
             m "we have to set out our first plan of business!"
@@ -102,20 +107,155 @@ label opendoor1:
 label funding:
     p "Well you need money to make for like comic production and stuff..."
     p "And if we don't want to get involved with the industry, then we probably need to find a way to fund everything right??"
+    show maya happy armdrooptalking
     m "yesyes makes sense makes sense makes sense."
+    show maya happy armdroopquiet
     p "My only issue is I have no idea where we'd GET that funding from"
+    show maya happy armbacktalking
     m "hrmhrm.. well i've got a few ideas if you want them??"
-    m "they may not be.... 100% legal tho.. mwehehehehehe..."
+    show maya happy armdrooptalking
+    m "they may not be.... completely legal tho.. mwehehehehehe..."
+    show maya happy armdroopquiet
     menu:
         "...."
         "I mean if we have no other options...":
             p "Sure, what are your ideas?"
-        "I do NOT trust a single one of your ideas."
+        "I do NOT trust a single one of your ideas.":
+            show maya mad talking
             m "hey!!!! they're not that bad i swear..."
+    show maya happy armbacktalking
     m "we could either rob a bank (we risk jail but i can escape :D)"
     m "we could go to the casino and do some big winning"
     m "or we could sell our souls to an evil witch!"
-    
+    show maya happy armbackquiet
+    p "All those options sound like terrible ideas..."
+    show maya happy armdrooptalking
+    m "do u have anything else we could do (· 3 ·) ?"
+    show maya happy armdroopquiet
+    p "No..."
+    show maya happy armdrooptalking
+    m "wellllll what option dya think we should go 4?"
+    menu: 
+        "Hmm..."
+        "Rob a bank":
+            jump bankrobbery
+        "Casino":
+            "lets go gambling!"
+            jump gambling
+        "Evil witch":
+            jump witch
+    return
+label witch:
+    p "You know I sort of feel like selling our souls would be the least finanically risky option..."
+    p "I'd rather have no soul than be in debt."
+    m "i've never had a soul so it's good ur willing to sell urs first"
+    p "???"
+    m "anyywayys i've got some good hookups for a local witch!"
+    m "a friend of a friend type scenario yk?"
+    p "I have no clue how you friend of a friend that type of thing but okay"
+    m "it dooooes take a few rituals to get to the witch tho"
+    m "do u happen to have any salamander bones?"
+    p "Why the hell would I have that."
+    m "okay okay i'll provide :3"
+    p "Why the hell do YOU have that."
+    m "and i'm sure u probably have human blood in you as well right?"
+    p "Yes???"
+    show maya happy armbacktalking
+    m "Okay perfect!"
+    m "let me just"
+    show maya happy armdroopquiet
+    show knife
+    p "..."
+    show maya happy armdroopquiet:
+        xalign 0.6 yalign 0.5
+        linear 0.2 xalign 0.6 yalign 0.5
+        linear 0.2 xalign 0.4 yalign 0.5
+        repeat 2
+    show knife bloody:
+        xalign 0.6 yalign 0.5
+        linear 0.2 xalign 0.6 yalign 0.6
+        linear 0.2 xalign 0.4 yalign 0.5
+        repeat 2
+    "OUCH!"
+    show maya happy armdroopquiet at truecenter
+    show knife bloody at truecenter
+    p "What the hell-"
+    show maya happy armdrooptalking
+    m "okay now all i need to do is just do this, this, and this!"
+    scene black with dissolve
+    show witch normal orb at left with dissolve
+    w "Hello there mortal humans..."
+    w "I see you've summoned me..."
+    show maya happy armdrooptalking at right with dissolve
+    m "yep yep! we're here to sell our souls!"
+    m "we want lot's cash."
+    show maya happy armdroopquiet
+    w "Hm Hm..."
+    w "Very interesting..."
+    w "Well I'm sure you two must know my magic come at a price?"
+    p "I mean we're offering you our souls..."
+    w "Not that kind of price. Your soul is just... A service cost to put it that way."
+    w "Magic always comes at a cost, drawback, or limitation."
+    w "My orb is powerful but it can only create what it's given"
+    m "oh so ur magic comes from that little sparkly thing."
+    w "You will refer to the orb with RESPECT. And yes. It does."
+    m "kewlll :D"
+    w "So getting back to the topic on hand."
+    w "I will give you a choice of your fate."
+    w "I will either give you a magic item, and you'll need figure out how to use it to reach your goal"
+    w "Or, if you want it nice and easy."
+    w "I can perform a little reality bending spell for you, that will give you all you desire."
+    w "And the magic will take the cost for you."
+    p "Hmm...."
+    menu: 
+        "Ask for the magic item":
+            jump magicgirl
+        "Ask for the reality bending spell":
+            jump greed
+        "Steal the orb.":
+            jump stealorb
+    return
+
+label stealorb:
+    "*snatch*"
+    #audio
+    show witch normal orbless
+    pause 1
+    show witch no arms
+    pause 2
+    show witch evil orbless
+    w "What. Did. You. Just. Do."
+    p "Take that evil lady! We'll just use the magic ourselves!"
+    m "ermm idk if thats a good idea-"
+    p "I mean I'm sure it's not that hard-"
+    "ZAP"
+    #audio
+    p "We can probably figure it out..."
+    w "You don't know what you're dealing with. The magic you have in your hands."
+    p "Um... Er..."
+    "PEW PEW."
+    #audio
+    show witch evil handsback
+    w "I'm happy to watch what becomes of you."
+    # audio woosh woosh
+    p "What. Whats happening!!!"
+    # everything goes bright
+    scene white with dissolve
+    pause 0.2
+    scene bg ponyville at truecenter with dissolve:
+        zoom 0.5
+    show maya happy armdroopquiet with dissolve
+    "...."
+    p "Where the fuck are we."
+    show maya at left
+    show twilightsparkle at right with moveinright: 
+        zoom 0.5
+    "Twilight Sparkle" "Hello there! Welcome to Ponyville!"
+    show maya happy armdrooptalking
+    #make her spin if u have the time
+    m "OH MY GOD ITS TWILIGHT SPARKLE!!!!"
+    "ENDING MANE 6 - Trapped in MLP"
+    return
 label dontopen:
     "*DINGDINGDINGDING*"
     "Hm this person REALLY wants you to open the door."
