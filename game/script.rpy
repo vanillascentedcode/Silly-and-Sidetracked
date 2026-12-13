@@ -6,11 +6,6 @@ define m = Character("xXThe_Dark_Monarch4434Xx")
 define p = Character ("You")
 define w = Character("Witch")
 label start:
-
-    # Show a background. This uses a placeholder by default, but you can
-    # add a file (named either "bg room.png" or "bg room.jpg") to the
-    # images directory to show it.
-
     scene bg room
 
     "Ah.. Today you wake up in another day of your mundane life."
@@ -18,7 +13,7 @@ label start:
     "It's been a dream of yours ever since you were a young creature.... And yesterday you finally had the guts to open the internet and post a forum ask for an artist."
     "How brave."
     "You open up your PC to check your page. SURELY loads of people have FLOCKED to join in on your absolutely wonderful pitch."
-    scene bg computer
+    scene bg computer with fade
     "One notification."
     "what."
 
@@ -30,17 +25,21 @@ label start:
         "Cry in anguish":
             "You pathetically sob for a bit"
             "And then you open up the message anyways because you're still a bit desperate"
-    scene bg computermessage
-    "COMPUTER"
-    #this will be like um wehere maya messages you and you meet her. maybe she can say like "xXThe_Dark_Monarch234356870Xx: *h3llo th3r3! luv ur comik id3a. i hav3 some sugg3stions. l3ts work together :3"
-    #"coffeewithsulfur: thank you so much for showing interest! 
-    # 'thanks! could you send me some of your art?"
-    # xXThe_Dark_Monarch234356870Xx: yisyis l3mm3 send ovr
-    #*sends broken png
-    # 'im so sorry the file isn't working? do you have any other way to show me?"
-    # xXThe_Dark_Monarch234356870Xx: hmmm...idk if i can send u another image. wait a few minutes...
-    # xXThe_Dark_Monarch234356870Xx went offline
-    scene bg room
+    scene bg computermessage1 
+    "xXThe_Dark_Monarch4434Xx: hi i would luv 2 help u :333"
+    scene bg computermessage2
+    "You type a message back"
+    scene bg computermessage3
+    "xXThe_Dark_Monarch4434Xx: yisyis lemme send over"
+    scene bg computermessage4
+    "xXThe_Dark_Monarch4434Xx: *blank image*"
+    scene bg computermessage5 
+    "You type back another message"
+    scene bg computermessage6
+    "xXThe_Dark_Monarch4434Xx: hm ive got a better idea :3"
+    scene bg computermessage7
+    "xXThe_Dark_Monarch4434Xx went offline"
+    scene bg room with fade
     "Huh that was an interesting interaction."
     "Guess we'll have to wait a bit before-"
     "DING DONG"
@@ -48,9 +47,9 @@ label start:
 menu:
     "Do I open the door?"
     "Open the door":
-            scene bg door 
+            scene bg door with dissolve
             pause .5
-            scene bg dooropen
+            scene bg dooropen with dissolve
             show maya happy armdroopquiet with dissolve
             "    "
             jump opendoor1
@@ -78,7 +77,7 @@ label opendoor1:
             scene bg door
             show maya happy armdrooptalking
             m "first lemme show u my supa awesome portfolio..."
-            #show image portfolio
+            show portfolio
             "Hm... It's.. Not that good.,,,,"
             "But better than anything you could do so I guess it's a start?"
             hide image portfolio
@@ -92,8 +91,6 @@ label opendoor1:
                     jump storyboard
                 "Find a way to fund all comic-making costs":
                     jump funding
-                "Try to get connections into the industry":
-                    jump connections
                 "Actually I don't think I want to work with you.":
                     jump psycho
 
@@ -110,6 +107,7 @@ label storyboard:
     p "Um, just for chapter 1..."
     show maya happy armbacktalking
     m "purrfect! u can write the next chapter while i draw the first!"
+    scene bg room with fade
     show maya happy armdroopquiet
     "You and xXThe_Dark_Monarch4434Xx create together for the next few hours."
     p "You know dark monarch, we've been working together for a while but I don't even know that much about you!"
@@ -177,7 +175,8 @@ label storyboard:
             jump netizens
 #ending 11:
 label publishingend:
-    scene bg comicbuilding with dissolve
+    scene bg comicbuilding with dissolve:
+        zoom 2
     p "Okay we need to find out who would accept our comic for publishing..."
     p "We should be very careful in finding someone since we could get kicked out for being too desperate."
     show maya happy armdrooptalking  at right with moveinright
@@ -209,11 +208,15 @@ label publishingend:
 label netizens:
     p  "Publishing online sounds like it could be a good idea."
     p "No risk right?"
+    show maya happy armbacktalking
     m "mmm the problem would be that theres a good chance no one would see it... ('>m>)"
+    show maya happy armbackquiet
     p "We could always just promote it really hard!"
     p "A lot of the comics I find online I find through social media, so we could push it through there."
     p "I don't know much about social media though..."
+    show maya happy armdrooptalking
     m "oooo i have some ideas... you could let me help you out! (owo)/"
+    show maya happy armdroopquiet
     menu:
         "Sure! That works out really well":
             jump mcytend
@@ -221,9 +224,13 @@ label netizens:
             jump controversyend
 label controversyend:
     p "I think I would prefer to just do it myself..."
+    show maya sad armdroopquiet
     m "aw man.."
+    show maya sad armdroopquiet
     p "Hey you can draw chapter 2 while I publish the comic."
-    m "oki dokee."
+    show maya happy armbacktalking
+    m "oki doki doki!!"
+    scene bg net with fade
     "You search up 'ways to post comics online' and find out about this site called WEBTOON"
     "Apparently it's kind of a sell out site but you've gotta start somewhere!"
     "After intense fiddling you get it uploaded! It'll probably take a while for anyone to see it there."
@@ -231,15 +238,21 @@ label controversyend:
     "You post the pages on instagram, tiktok, and also tumblr i guess."
     p "I can't wait for people to see this..."
     p "Gertrude, I've posted the comics online now."
+    show maya happy armdrooptalking at right with moveinbottom
     m "ooooo check the comments!!"
+    show maya happy armbackquiet
     "The art is kind of charming but the writing on this seriously sucks. Genuine sci-fi slop."
     p "WHAT THE HECK???"
+    show maya happy armdrooptalking
     m "yayy they like my art!"
+    show maya happy armdroopquiet
     p "I will not stand for this rudeness."
     p "*I don't think you could wrte anything better* Take that!"
     "I'm actually a published authour. Also it's write* If you think you have good writing check for a damn typo first."
     p "He's probably lying right."
+    show maya happy armdrooptalking
     m "I could doxx him for you."
+    show maya happy armdroopquiet
     menu:
         "Do it.":
             "xXThe_Dark_Monarch4434Xx writes up a twitter post details everything about the users life, trying to get people to hate train on them."
@@ -247,46 +260,120 @@ label controversyend:
             "You're both cancelled off of the face of the internet, and no one is willing to work with you anymore"
             "ENDING 9 - CANCELLED!"
             return
-        "Maybe we should give up on internet publishing...":
-            m "should we just reach out to a publishing studio then? :<"
-            p "Yeah probably."
+        "No that's wrong":
+            show maya happy armbacktalking
+            m "is that a danganronpa reference"
+            show maya happy armdroopquiet
+            p "What's Danganronpa"
+            show maya happy armbacktalking
+            m "nvm"
+            show maya happy armbackquiet
+            jump BLend
+#ending 3
+label BLend:
+    p "Sigh if promoting on social media doesn't work, how will we get people to read our comic??"
+    show maya happy armdrooptalking
+    m "hrm... we could either try to get connections to promote for us"
+    m "or we could..,, 'change the genre' if ykwim >wo"
+    show maya happy armdroopquiet
+    p "No what do you mean."
+    show maya happy armdrooptalking
+    m "appeal to the fujos! turn it into a bl! bls r like the only thing popular on webtoon so its a surefire racetrack 2 success"
+    p "What are you on about."
+    show maya happy armdrooptalking
+    m "dontcha know what bl is?"
+    show maya happy armdroopquiet
+    menu: 
+        "Yes I know what bl is":
+            p "It's just... is that really the best idea for our comic?"
+            show maya happy armbacktalking
+            m "well what do u think?"
+        "No???":
+            show maya happy armdrooptalking
+            m "bl stands 4 'boys love' and its wehere u have a story where two boys kiss and stuff"
+            show maya happy armdroopquiet
+            p "And you think this will save the comic?"
+            show maya happy armdrooptalking
+            m "well do you want to try it?"
+    menu: 
+        "I do not want to make a bl.":
+            show maya happy armdrooptalking
+            m "hm...shoudl we just try the publishing company then?"
+            show maya happy armdroopquiet
+            p "Yeah I guess."
             jump publishingend
+        "You know what yeah. lets make it bl.":
+            show maya happy armdrooptalking
+            m "my fujo propaganda is working."
+            show maya happy armdroopquiet
+    "The two of you work together to create a beautiful boys love titled 'An alien love' and post the chapters on Webtoon."
+    "It got super popular and you're able to keep posting together."
+    "It gets turned into an ORIGINALS series and even gets a comic dub advertisement!"
+    "However things turn sour once people start hate training it for being 'cringe' (and also for xXThe_Dark_Monarch4434Xx dark internet history...)"
+    "And a part of you feels a loss for what your story could have been..."
+    "ENDING 3 - Hated BL"
 #ending 10
 label mcytend:
-    P "Yeah you can figure that out.."
+    p "Yeah you can figure that out.."
+    show maya happy armdrooptalking
     m "u just get to finishing the chapter 3 script, ill be on your computer doing internet stuff (>wo)>"
+    show maya happy armdroopquiet
     p "Actually I don't think I want you on my-"
+    hide maya happy armdroopquiet with fade
     "xXThe_Dark_Monarch4434Xx starts doing stuff on your computer."
     p "You know what. Whatever..."
     "You work on your script for a bit, until xXThe_Dark_Monarch4434Xx starts speaking to themself."
+    show maya happy armbacktalking with moveinbottom
     m "whaat is up alien nation!!1! 2day we'll be streaming skywars all day! pls donate big sub number ."
     p "what. what is she doing."
+    show maya happy armbackquiet
     p "Gertrude what the hell are you doing."
+    show maya sad armdrooptalking
     m "no dont call me that!!! we'll get doxxed!!!"
+    show maya sad armdroopquiet
     p "????"
     p "WHY are you doing minecraft streaming we're meant to be promoting the comic."
-    m "welll minecraft is mega popular rn and i love minecraft so we take minecraft people put them into comic people then boom boom we have loads of comic people yesyes!"
+    show maya happy armbacktalking
+    m "welll minecraft is mega popular rn and i love minecraft so we take minecraft people put them into comic people then boom boom we have loads of comic people!"
+    show maya happy armbackquiet
     p "What are you on about?"
-    m "mmm no ones watching our stream yet (╥m╥)"
+    show maya sad armdrooptalking
+    m "noooo no ones watching our stream yet (╥m╥)"
+    show maya happy armdrooptalking
     m "yk actually whats mega popular is multiplayer smp"
     m "take my ipad and play with me."
-    m "that'll rake in the views B3"
+    m "that'll rake in the views BD"
+    show maya happy armbackquiet
     menu:
         "What no.":
-                m "ehhhh don't care"
-        "Sure whatever"
+            show maya happy armdrooptalking
+            m "ehhhh don't care"
+        "Sure whatever":
+            p "I mean I guess if it gets us more people reading the comic...."
+    show maya happy armdroopquiet:
+        xalign 0.5 yalign 0.5
+        linear 0.2 xalign 0.6 yalign 0.5
+        linear 0.4 xalign 0.4 yalign 0.5
+        linear 0.2 xalign 0.5 yalign 0.5        
     "xXThe_Dark_Monarch4434Xx shoves an ipad into your hands"
+    
+    show maya happy armdrooptalking at truecenter
     m "get playing!!!"
+    show maya happy armdroopquiet
     p "You know if you had this with minecraft on it I don't know why you decided to steal my computer"
     p "Also I don't even have minecraft how did you-"
+    show maya happy armbacktalking
     m "okay everyone i'm on today with my bestie and today im gonna rek them in pvp!!!!"
+    show maya happy armbackquiet
     p "How do you know I'm not gonna beat you, huh?"
+    show maya happy armdrooptalking
     m "mwehehehe, game on!!"
     "Somehow the two of you get famous for your horrible minecraft skills"
     "You both get so successful you abandon working on the comic"
     "And live the rest of your lives as minecraft streamers"
     "(before xXThe_Dark_Monarch4434Xx got cancelled for doxxing)"
     "ENDING 10 - Minecraft streamers"
+    return
 label funding:
     p "Well you need money to make for like comic production and stuff..."
     p "And if we don't want to get involved with the industry, then we probably need to find a way to fund everything right??"
@@ -340,21 +427,34 @@ label bankrobbery:
     p "I don't feel comfortable-"
     #maya wonders off
     p "Okay."
+    scene bg bankinside
+    show kobeni at right
+    show maya happy armdrooptalking at left with moveinleft
     m "Give us the money or we shoot!!!!"
+    show maya happy armdroopquiet
     "Kobeni Higashiyama" "Ahhhh!!!! Okay I'll give it to you!!!"
+    show maya happy armdrooptalking
     m "mwehehehehe.."
+    show maya happy armdroopquiet
     "Kobeni Higashiyama" "Here you go!! Everything we have!"
+    show maya happy armdrooptalking
     m "tank u berry much!"
     m "let's get out of here"
+    scene bg outside with fade
     "You rush outside and notice the cops approaching your location!"
     "You and xXThe_Dark_Monarch4434Xx try to run away-"
     "BANG BANG"
     p "ARGHHH MY LEG!"
-    m "nooo!!! i'll save you"
+    show maya sad armbacktalking with moveinright
+    m "nooo!!! i'll save you!!!"
     "xXThe_Dark_Monarch4434Xx drops the bag of money to help you out, but it gives the cops time to catch you."
     "You're both locked away in prison for the rest of your lives"
     "The silver lining would be that you're locked up together, but xXThe_Dark_Monarch4434Xx isn't the best company..."
-    "ENDING 9 - LOCKED UP"
+    "ENDING 8 - LOCKED UP"
+label gambling:
+    "okay this ending wasn;t finsihed in time"
+    "um um pretend you btoh lost all your money!"
+    "ENDING 2 - gambling? "
 label witch:
     p "You know I sort of feel like selling our souls would be the least finanically risky option..."
     p "I'd rather have no soul than be in debt."
@@ -450,7 +550,7 @@ label greed:
         "You and xXThe_Dark_Monarch4434Xx live a life full of riches and money"
         "But you can't help but feel like something is missing..."
         "You two can't even remember why you met in the first place."
-        scene mansion
+        scene bg mansion
         show maya sad armdrooptalking
         m "I CAN'T HANDLE BEING AROUND YOU ANYMORE. WE HAVE NOTHING IN COMMON."
         show maya sad armdroopquiet
@@ -473,11 +573,62 @@ label greed:
 label magicgirl: 
     p "I feel like the spell would come with too much a drawback, so I guess I'll take the magic item?"
     w "I see..."
-    w ""
+    w "Here is an item that you can use to make your ambitions come to life, but there will be things you need to do to make the magic work."
     show witch evil orb
     w "Have fun with your choice...."
     scene bg room with dissolve
     show maya happy armbackquiet with dissolve
+    p "Hm she gave me this stick with a jewel on it."
+    m "OH MY CELESTIA WE GET TO BE MAGICAL GIRLS!!!!"
+    p "What is a 'magical girl'."
+    m "u like defeat evil and transform with frilly dresses 'w'"
+    p "How will this get us funding for the comic..."
+    m "hrm maybe if we make everyone like us by defeating evil monsters theyll give us money <.<"
+    p "I don't think there are any evil monsters for us to defeat."
+    m "do u go out often?"
+    p "...No"
+    m "well then we should explore outside for monsters!"
+    scene bg outside
+    "CRASH"
+    show monster at left
+    show maya happy armdrooptalking at right with dissolve
+    m "omg there really r monsters out here!!!!"
+    p "Gah! What do I do!"
+    m "Just shoot it with the power of friendship!"
+    p "How do I do that????"
+    m "Think about good and happy things and point your wand at it!!!"
+    "You point your wand up to the monster and you..."
+    menu:
+        "Think about the magic of friendship.":
+            jump worldheroes
+        "Think about how you'd prefer to be making the comic right now":
+            jump supervillains
+#ending 5
+label worldheroes:
+    "You defeat the monster with the power of friendship, and transform into a beautiful frilly costume that we'll never see due to time limitations!!!"
+    m "wonderhoy!!!! u did it!!! AND YOU LOOK SOOOOOO KAWAIII!!!!"
+    "Random person" "Wow look at that frilly over there! They just defeated that monster!"
+    "Other Random Person" "That must be the hero here to save us all!"
+    m "oooo ur getting popular aren't you..."
+    "A flock of people swarm you, praising you as their new hero."
+    "You're now expected to protect the world from evil."
+    "xXThe_Dark_Monarch4434Xx agrees to keep working on the comic art if you let her transform a few times."
+    "ENDING 5 - MAHOU SHOUJO"
+#ending 4
+label supervillains:
+    "You shoot the wand but nothing shoots out except.. More monsters??!?"
+    m "u didn't think about friendship did u...."
+    p "OKAY I DIDN'T KNOW THE WAND WOULD DO THAT!!!"
+    "Random civillian" "THAT PERSON JUST CREATED A NEW MONSTER!!!"
+    p "No! No! That was an accident"
+    "Other civillian" "They must be the one behind the monsters! Police!!!"
+    p "This is all a misconception!! Ah!!!"
+    m "bro we've gotta get outta here. (.m.')"
+    "Cops " "Get over here villain!"
+    m "RUN!!!"
+    "You and xXThe_Dark_Monarch4434Xx run away, and now you're the major suspect for the new monster surge in the city"
+    "You live the rest of your life in hiding"
+    "ENDING 4 - Accidental Super Villain"
 #ending 6:
 label stealorb:
     "*snatch*"
@@ -503,9 +654,7 @@ label stealorb:
     # audio woosh woosh
     p "What. Whats happening!!!"
     # everything goes bright
-    scene white with dissolve
-    pause 0.2
-    scene bg ponyville at truecenter with dissolve:
+    scene bg ponyville at truecenter with fade:
         zoom 0.5
     show maya happy armdroopquiet with dissolve
     "...."
@@ -519,6 +668,11 @@ label stealorb:
     m "OH MY GOD ITS TWILIGHT SPARKLE!!!!"
     "ENDING MANE 6 - Trapped in MLP"
     return
+label connections:
+    p "Everythings about who you know, we gotta get connections."
+    m "hrmm ik a lot of ppl who know people :3"
+    p "Really?"
+    m "ya lemme hit up my contacts"  
 label dontopen:
     "*DINGDINGDINGDING*"
     "Hm this person REALLY wants you to open the door."
@@ -545,7 +699,7 @@ label dontopen:
                     "    "
                     jump opendoor1
                 "Eh it's probably just a salesman":
-                    scene door explode
+                    scene bg dooropen
                     "CRASH!!!"
                     p "MY DOOR?"
                     "???" "anyone home~~~"
@@ -590,7 +744,6 @@ label psycho:
             jump brokedeath
 #ending 1:
 label brokedeath:
-    scene bg brokedeath
     p "Sigh... I guess it was always gonna be this way..."
     p "Dying alone..."
     p "Goodbye cruel world!"
