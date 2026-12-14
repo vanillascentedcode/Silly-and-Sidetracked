@@ -1,7 +1,4 @@
-﻿# images needed: 
-    # bg end 1
-    # art portfolio
-    # computer chat
+﻿
 define m = Character("xXThe_Dark_Monarch4434Xx")
 define p = Character ("You")
 define w = Character("Witch")
@@ -77,7 +74,8 @@ label opendoor1:
             scene bg door
             show maya happy armdrooptalking
             m "first lemme show u my supa awesome portfolio..."
-            show portfolio
+            show portfolio with moveinbottom
+            "*Swish"
             "Hm... It's.. Not that good.,,,,"
             "But better than anything you could do so I guess it's a start?"
             hide image portfolio
@@ -312,6 +310,7 @@ label BLend:
     "However things turn sour once people start hate training it for being 'cringe' (and also for xXThe_Dark_Monarch4434Xx dark internet history...)"
     "And a part of you feels a loss for what your story could have been..."
     "ENDING 3 - Hated BL"
+    return
 #ending 10
 label mcytend:
     p "Yeah you can figure that out.."
@@ -418,17 +417,32 @@ label funding:
 #ending 8
 label bankrobbery:
     p "I feel like we could pull off a bankrobbery. Maybe."
+    show maya happy armbacktalking
     m "i finally get to live my henry stikmin fantasies..."
+    show maya happy armbackquiet
     p "That's nice."
-    scene bg bank
+    scene bg bank:
+        zoom 2.5
+        xalign 0.5 yalign 1.0
+    show maya happy armbackquiet
     p "So we're really just going into this no plan?"
+    show maya happy armdrooptalking
     m "eyup!"
     m "so 1st we gotta threaten the counter."
     p "I don't feel comfortable-"
-    #maya wonders off
+    show maya happy armbackquiet:
+        xalign 0.5 yalign 0.5
+        linear 0.5 xalign 1.5
+    pause 0.5
+    hide maya
+    "Maya runs off into the bank."
     p "Okay."
-    scene bg bankinside
-    show kobeni at right
+    scene bg bankinside:
+        zoom 3.3
+        xalign 0.5 yalign 0.5
+    show kobeni at right:
+        zoom 3
+        yalign 0.0
     show maya happy armdrooptalking at left with moveinleft
     m "Give us the money or we shoot!!!!"
     show maya happy armdroopquiet
@@ -440,7 +454,8 @@ label bankrobbery:
     show maya happy armdrooptalking
     m "tank u berry much!"
     m "let's get out of here"
-    scene bg outside with fade
+    scene bg outside with fade:
+        zoom 2.0
     "You rush outside and notice the cops approaching your location!"
     "You and xXThe_Dark_Monarch4434Xx try to run away-"
     "BANG BANG"
@@ -451,24 +466,36 @@ label bankrobbery:
     "You're both locked away in prison for the rest of your lives"
     "The silver lining would be that you're locked up together, but xXThe_Dark_Monarch4434Xx isn't the best company..."
     "ENDING 8 - LOCKED UP"
+    return
 label gambling:
     "okay this ending wasn;t finsihed in time"
     "um um pretend you btoh lost all your money!"
     "ENDING 2 - gambling? "
+    return
 label witch:
     p "You know I sort of feel like selling our souls would be the least finanically risky option..."
     p "I'd rather have no soul than be in debt."
+    show maya happy armdrooptalking
     m "i've never had a soul so it's good ur willing to sell urs first"
+    show maya happy armdroopquiet
     p "???"
+    show maya happy armbacktalking
     m "anyywayys i've got some good hookups for a local witch!"
     m "a friend of a friend type scenario yk?"
+    show maya happy armbackquiet
     p "I have no clue how you friend of a friend that type of thing but okay"
+    show maya happy armdrooptalking
     m "it dooooes take a few rituals to get to the witch tho"
     m "do u happen to have any salamander bones?"
+    show maya happy armdroopquiet
     p "Why the hell would I have that."
+    show maya happy armdrooptalking
     m "okay okay i'll provide :3"
+    show maya happy armdroopquiet
     p "Why the hell do YOU have that."
+    show maya happy armdrooptalking
     m "and i'm sure u probably have human blood in you as well right?"
+    show maya happy armdroopquiet
     p "Yes???"
     show maya happy armbacktalking
     m "Okay perfect!"
@@ -507,9 +534,13 @@ label witch:
     w "Not that kind of price. Your soul is just... A service cost to put it that way."
     w "Magic always comes at a cost, drawback, or limitation."
     w "My orb is powerful but it can only create what it's given"
+    show maya happy armbacktalking
     m "oh so ur magic comes from that little sparkly thing."
+    show maya happy armbackquiet
     w "You will refer to the orb with RESPECT. And yes. It does."
+    show maya happy armdrooptalking
     m "kewlll :D"
+    show maya happy armdroopquiet
     w "So getting back to the topic on hand."
     w "I will give you a choice of your fate."
     w "I will either give you a magic item, and you'll need figure out how to use it to reach your goal"
@@ -524,7 +555,6 @@ label witch:
             jump greed
         "Steal the orb.":
             jump stealorb
-    return
 #ending 7:
 label greed:
         p "I want it fast and quick."
@@ -536,21 +566,29 @@ label greed:
         show maya happy armdroopquiet with dissolve
         "   "
         p "Hm... I don't feel different..."
+        show maya happy armdrooptalking
         m "check ur bank acc"
+        show maya happy armdroopquiet
         "You open your bank account, and see 5 million dollars!!?!"
         p "OH MY GOD I'M RICH!!!"
+        show maya happy armdrooptalking
         m "oooo nice"
+        show maya happy armdroopquiet
         p "I could do so much with this... I could buy a house... A yacht..."
         p "I could fly to another country!"
+        show maya happy armbacktalking
         m "ummmm wasn't there like a reason we went to get this money."
+        show maya happy armbackquiet
         p "Hm..."
         p "I think so but I don't remember..."
         p "Oh well probably not important."
         p "Let's do some spending!"
+        scene bg mansion with fade:
+            zoom 4
+            xalign 0.5 yalign 0.5
         "You and xXThe_Dark_Monarch4434Xx live a life full of riches and money"
         "But you can't help but feel like something is missing..."
         "You two can't even remember why you met in the first place."
-        scene bg mansion
         show maya sad armdrooptalking
         m "I CAN'T HANDLE BEING AROUND YOU ANYMORE. WE HAVE NOTHING IN COMMON."
         show maya sad armdroopquiet
@@ -570,6 +608,7 @@ label greed:
         "No interests."
         "You realise the cost of the spell now."
         "ENDING 7 - A lonely existence"
+        return
 label magicgirl: 
     p "I feel like the spell would come with too much a drawback, so I guess I'll take the magic item?"
     w "I see..."
@@ -579,24 +618,39 @@ label magicgirl:
     scene bg room with dissolve
     show maya happy armbackquiet with dissolve
     p "Hm she gave me this stick with a jewel on it."
+    show maya happy armdrooptalking
     m "OH MY CELESTIA WE GET TO BE MAGICAL GIRLS!!!!"
-    p "What is a 'magical girl'."
+    show maya happy armdroopquiet
+    p "What is a 'magical girl'."   
+    show maya armdrooptalking
     m "u like defeat evil and transform with frilly dresses 'w'"
-    p "How will this get us funding for the comic..."
+    show maya happy armdroopquiet
+    p "And how will this get us funding for the comic...?"
+    show maya happy armbacktalking
     m "hrm maybe if we make everyone like us by defeating evil monsters theyll give us money <.<"
+    show maya happy armbackquiet
     p "I don't think there are any evil monsters for us to defeat."
+    show maya happy armdrooptalking
     m "do u go out often?"
+    show maya happy armdroopquiet
     p "...No"
+    show maya happy armdrooptalking
     m "well then we should explore outside for monsters!"
-    scene bg outside
+    scene bg outside with fade:
+        zoom 2.0
     "CRASH"
-    show monster at left
+    show monster at left with moveinleft
     show maya happy armdrooptalking at right with dissolve
     m "omg there really r monsters out here!!!!"
+    show maya happy armdroopquiet
     p "Gah! What do I do!"
+    show maya happy armdrooptalking
     m "Just shoot it with the power of friendship!"
+    show maya happy armdroopquiet
     p "How do I do that????"
+    show maya happy armdrooptalking
     m "Think about good and happy things and point your wand at it!!!"
+    show maya happy armdroopquiet
     "You point your wand up to the monster and you..."
     menu:
         "Think about the magic of friendship.":
@@ -606,29 +660,41 @@ label magicgirl:
 #ending 5
 label worldheroes:
     "You defeat the monster with the power of friendship, and transform into a beautiful frilly costume that we'll never see due to time limitations!!!"
+    show maya happy armdrooptalking
     m "wonderhoy!!!! u did it!!! AND YOU LOOK SOOOOOO KAWAIII!!!!"
+    show maya happy armdroopquiet
     "Random person" "Wow look at that frilly over there! They just defeated that monster!"
     "Other Random Person" "That must be the hero here to save us all!"
+    show maya happy armbacktalking
     m "oooo ur getting popular aren't you..."
+    show maya happy armbackquiet
     "A flock of people swarm you, praising you as their new hero."
     "You're now expected to protect the world from evil."
     "xXThe_Dark_Monarch4434Xx agrees to keep working on the comic art if you let her transform a few times."
     "ENDING 5 - MAHOU SHOUJO"
+    return
 #ending 4
 label supervillains:
     "You shoot the wand but nothing shoots out except.. More monsters??!?"
+    show maya mad talking
     m "u didn't think about friendship did u...."
+    show maya happy armbackquiet
     p "OKAY I DIDN'T KNOW THE WAND WOULD DO THAT!!!"
     "Random civillian" "THAT PERSON JUST CREATED A NEW MONSTER!!!"
     p "No! No! That was an accident"
     "Other civillian" "They must be the one behind the monsters! Police!!!"
     p "This is all a misconception!! Ah!!!"
+    show maya happy armdrooptalking
     m "bro we've gotta get outta here. (.m.')"
+    show maya happy armdroopquiet
     "Cops " "Get over here villain!"
+    show maya happy armbacktalking
     m "RUN!!!"
+    hide maya happy armbackquiet with dissolve
     "You and xXThe_Dark_Monarch4434Xx run away, and now you're the major suspect for the new monster surge in the city"
     "You live the rest of your life in hiding"
     "ENDING 4 - Accidental Super Villain"
+    return
 #ending 6:
 label stealorb:
     "*snatch*"
@@ -640,7 +706,9 @@ label stealorb:
     show witch evil orbless
     w "What. Did. You. Just. Do."
     p "Take that evil lady! We'll just use the magic ourselves!"
+    show maya mad talking
     m "ermm idk if thats a good idea-"
+    show maya happy armbackquiet
     p "I mean I'm sure it's not that hard-"
     "ZAP"
     #audio
@@ -651,7 +719,7 @@ label stealorb:
     #audio
     show witch evil handsback
     w "I'm happy to watch what becomes of you."
-    # audio woosh woosh
+    "WOOSH WOOSH!"
     p "What. Whats happening!!!"
     # everything goes bright
     scene bg ponyville at truecenter with fade:
